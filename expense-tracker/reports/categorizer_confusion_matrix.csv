@@ -1,0 +1,9 @@
+,Bills,Education,Entertainment,Food,Health,Other,Shopping,Travel
+Bills,13,0,0,0,0,0,0,0
+Education,0,14,0,0,0,0,0,0
+Entertainment,0,0,13,0,0,0,0,0
+Food,0,0,0,10,0,3,0,1
+Health,0,0,0,1,10,0,0,1
+Other,0,0,0,0,0,12,0,0
+Shopping,0,0,0,1,0,0,13,0
+Travel,0,0,0,0,0,0,0,14

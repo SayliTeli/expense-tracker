@@ -1,0 +1,13 @@
+{
+  "best_model": "char tfidf + LogisticRegression (C=10)",
+  "cv_accuracy": {
+    "word tfidf + LogisticRegression": 0.8420448179271709,
+    "word tfidf + NaiveBayes": 0.8515406162464988,
+    "char tfidf + LogisticRegression": 0.8963025210084034,
+    "char tfidf + LogisticRegression (C=10)": 0.9127450980392157
+  },
+  "test_accuracy": 0.9339622641509434,
+  "test_macro_f1": 0.9329383579383579,
+  "train_rows": 424,
+  "test_rows": 106
+}

@@ -1,0 +1,228 @@
+date,amount,description,category,planted_outlier
+2021-11-21,130.0,Rapido,Transportation,0
+2021-11-21,875.0,Lunch,Food,0
+2021-11-22,90.0,Dinner,Food,0
+2021-11-22,97.0,Lunch with company,Food,0
+2021-11-23,50.0,Rapido,Transportation,0
+2021-11-23,179.0,Dinner,Food,0
+2021-11-24,15.0,Snack,Food,0
+2021-11-24,70.0,Dinner,Food,0
+2021-11-24,20.0,Panipoori,Food,0
+2021-11-24,58.0,Rapido,Transportation,0
+2021-11-25,145.0,Lunch with company,Food,0
+2021-11-25,58.0,Rapido,Transportation,0
+2021-11-25,95.0,Dinner,Food,0
+2021-11-26,150.0,Beer,Food,0
+2021-11-26,102.0,Snack,Food,0
+2021-11-26,40.0,Panipoori,Food,0
+2021-11-26,150.0,Lunch with company,Food,0
+2021-11-26,60.0,Breakfast,Food,0
+2021-11-27,120.0,Dinner with gowdham,Food,0
+2021-11-27,130.0,Dinner with gowdham,Food,0
+2021-11-27,35.0,Rapido,Transportation,0
+2021-11-27,75.0,Lunch with company,Food,0
+2021-11-27,30.0,Breakfast,Food,0
+2021-11-28,94.0,Snack,Food,0
+2021-11-28,269.4,Zomato,Food,0
+2021-11-29,40.0,Lunch with company,Food,0
+2021-11-29,50.0,Dinner,Food,0
+2021-11-29,40.0,Panipoori,Food,0
+2021-11-29,40.0,Breakfast,Food,0
+2021-11-30,115.0,Bharath birthday,Other,0
+2021-11-30,128.0,Lunch with company,Food,0
+2021-11-30,70.0,Breakfast,Food,0
+2021-12-01,196.0,Showergel,Other,0
+2021-12-01,160.0,Lunch with company,Food,0
+2021-12-02,504.0,Ice cream,Food,0
+2021-12-02,75.0,Vadapaav,Food,0
+2021-12-03,25.0,Milk with bharath,Food,0
+2021-12-03,130.0,Belt,Other,0
+2021-12-03,20.0,Mask,Other,0
+2021-12-03,40.0,Snack,Food,0
+2021-12-04,324.0,Dinner,Food,0
+2021-12-04,65.0,Snack,Food,0
+2021-12-04,30.0,For company,Other,0
+2021-12-04,200.0,Breakfast,Food,0
+2021-12-05,25.0,Milk with bharath,Food,0
+2021-12-05,1800.0,Full hand and a hoodie,Other,0
+2021-12-05,4800.0,Rent,Other,0
+2021-12-06,25.0,Milk with bharath,Food,0
+2021-12-06,500.0,Shoe,Other,0
+2021-12-06,140.0,Cap,Other,0
+2021-12-06,150.0,Lunch with stu,Food,0
+2021-12-07,25.0,Milk with bharath,Food,0
+2021-12-07,15.0,Horlicks,Food,0
+2021-12-08,100.0,Lunch with stu,Food,0
+2021-12-08,15.0,5 star,Food,0
+2021-12-08,10.0,Milk,Food,0
+2021-12-09,40.0,Snack with bharath,Food,0
+2021-12-09,280.0,Lunch with company,Food,0
+2021-12-09,25.0,Milk with bharath,Food,0
+2021-12-09,110.0,Breakfast with stu,Food,0
+2021-12-10,241.0,Shopping,Food,0
+2021-12-10,195.0,Momos,Food,0
+2021-12-12,25.0,Milk with bharath,Food,0
+2021-12-14,40.0,Lunch,Food,0
+2021-12-14,75.0,Snacks,Food,0
+2021-12-14,80.0,Panipoori,Food,0
+2021-12-14,74.0,Snacks,Food,0
+2021-12-14,65.0,Milk with bharath,Food,0
+2021-12-16,30.0,Egg,Food,0
+2021-12-16,20.0,Panipoori,Food,0
+2021-12-16,30.0,Lunch,Food,0
+2021-12-16,110.0,Milk with bharath,Food,0
+2021-12-17,70.0,Milk with bharath,Food,0
+2021-12-17,110.0,Lunch with company,Food,0
+2021-12-17,50.0,Gave to gowdham,Other,0
+2021-12-18,100.0,To kumara,Other,0
+2021-12-18,200.0,To abijith,Other,0
+2021-12-18,113.0,To rahul,Food,0
+2021-12-18,363.72,Spiderman,Other,0
+2021-12-18,160.0,Lunch,Food,0
+2021-12-19,100.0,To siva,Other,0
+2021-12-20,80.0,Milk with bharath,Food,0
+2021-12-20,80.0,Taxi,Transportation,0
+2021-12-20,20.0,Snacks,Food,0
+2021-12-20,20.0,Water,Food,0
+2021-12-20,85.0,Lunch with barath,Food,0
+2021-12-20,40.0,Milk with bharath,Food,0
+2021-12-21,239.0,Dinner with barath,Food,0
+2021-12-21,25.0,Puffs,Food,0
+2021-12-21,18.0,Bun,Food,0
+2021-12-23,15.0,Lemon tea with company,Food,0
+2021-12-23,32.0,Puffs and coffee,Food,0
+2021-12-24,150.0,Beer,Other,0
+2021-12-24,262.0,Lunch with company,Food,0
+2021-12-25,504.0,Dinner with barath,Food,0
+2021-12-25,306.0,Cab,Transportation,0
+2021-12-25,400.0,Books,Other,0
+2021-12-25,30.0,Corn,Food,0
+2021-12-25,30.0,Water,Food,0
+2021-12-25,40.0,Milk with bharath,Food,0
+2021-12-27,115.0,Lunch with barath,Food,0
+2021-12-27,50.0,Coconut water with stu,Food,0
+2021-12-28,14.0,Coffee and thattai,Food,0
+2021-12-30,20.0,To barath,Food,0
+2021-12-30,43.0,Pg to office,Transportation,0
+2021-12-30,25.0,Horlicks + kolakattai,Food,0
+2021-12-30,199.0,Bommasandra to pg,Transportation,0
+2021-12-30,20.0,Water,Food,0
+2021-12-30,286.0,Rapido + toll,Transportation,0
+2022-01-01,85.0,Snacks,Food,0
+2022-01-02,8.0,Tablet to gowdham,Other,0
+2022-01-02,200.0,Dinner with barath,Food,0
+2022-01-02,725.0,Train to vnr,Transportation,0
+2022-01-03,10.0,Dairy milk,Food,0
+2022-01-03,300.0,Lunch unlimited nv,Food,0
+2022-01-04,1400.0,Arrear and reval fee,Other,0
+2022-01-04,106.0,Lunch with company,Food,0
+2022-01-04,80.0,To vicky,Other,0
+2022-01-04,107.0,Sent to preethi,Food,0
+2022-01-05,211.0,McDonald's with company,Food,0
+2022-01-05,40.0,Lended money returned to vishnu,Other,0
+2022-01-05,30.0,Lended money returned to kumara,Other,0
+2022-01-05,354.0,Jan 2nd with shakur and barath,Food,0
+2022-01-05,500.0,To gobi 1st 1/4th,Other,0
+2022-01-05,500.0,To abijith and to vicky lend money returned,Other,0
+2022-01-05,60.0,Refund for bus ticket,Transportation,0
+2022-01-05,388.0,Lunch with company,Food,0
+2022-01-06,20.0,Ketch up,Food,0
+2022-01-06,877.81,Dinner with roommate,Food,0
+2022-01-06,10.0,Bingo,Food,0
+2022-01-06,42.0,Rapido to pg,Transportation,0
+2022-01-07,15.0,Coffee + biscuit,Food,0
+2022-01-08,535.3,Lunch with gowdham,Food,0
+2022-01-08,4580.0,Rent,Other,0
+2022-01-10,106.0,Friday snacks with preethi gang,Food,0
+2022-01-11,135.5,Lunch with not preethi,Food,0
+2022-01-12,479.0,Recharge by gowdham,Other,0
+2022-01-12,301.75,Pizza,Food,0
+2022-01-13,66.0,Dinner,Food,0
+2022-01-13,43.0,Rapido to pg,Transportation,0
+2022-01-14,1530.0,Lunch pongal,Food,0
+2022-01-15,1365.0,Bus to Bangalore,Transportation,0
+2022-01-15,70.0,Snacks,Food,0
+2022-01-17,100.0,Eve snack,Food,0
+2022-01-18,301.15,Dinner,Food,0
+2022-01-18,59.0,Snack with preethi,Food,0
+2022-01-18,148.0,Lunch with company,Food,0
+2022-01-18,200.0,To kumara,Other,0
+2022-01-19,171.0,Lunch + chocolate for preethi,Food,0
+2022-01-21,188.0,Lunch with company,Food,0
+2022-01-21,37.0,Snacks,Food,0
+2022-01-23,40.0,Pepsi,Food,0
+2022-01-23,465.0,Dinner,Food,0
+2022-01-23,300.0,Sent to vicky,Food,0
+2022-01-23,302.0,Lunch,Food,0
+2022-01-23,176.0,Snacks with preethi and azar,Food,0
+2022-01-23,200.0,Badminton,Other,0
+2022-01-24,40.0,Snack,Food,0
+2022-01-24,133.0,Lunch with company,Food,0
+2022-01-25,259.0,Kfc date with myself,Food,0
+2022-01-25,18.0,Lemon tea,Food,0
+2022-01-25,325.0,Train to vnr,Transportation,0
+2022-01-26,115.0,Snacks,Food,0
+2022-01-26,25.0,Paani poori,Food,0
+2022-01-27,43.0,Rapido to pg,Transportation,0
+2022-01-27,300.0,To vicky,Other,0
+2022-01-27,100.0,To vishnu,Other,0
+2022-01-27,279.0,Zinger box meal,Food,0
+2022-01-28,10.0,Banana,Food,0
+2022-01-28,138.0,Lunch with company,Food,0
+2022-01-29,44.0,Rapido to pg,Transportation,0
+2022-01-29,100.0,Sent to barath,Other,0
+2022-01-30,155.0,Dinner,Food,0
+2022-01-30,120.0,Cycle gap,Food,0
+2022-01-30,105.0,Brunch,Food,0
+2022-01-31,50.0,Vnr to apk,Transportation,0
+2022-01-31,200.0,To vicky,Other,0
+2022-01-31,153.0,To ksr station,Transportation,0
+2022-02-02,120.0,Parotta,Food,0
+2022-02-03,50.0,Good soup,Food,0
+2022-02-03,150.0,To gowdham,Other,0
+2022-02-04,80.0,Shawarma,Food,0
+2022-02-06,125.0,Cakepark,Food,0
+2022-02-06,150.0,To kumara,Food,0
+2022-02-06,1000.0,To chennai,Transportation,0
+2022-02-06,1500.0,To gobi,Other,0
+2022-02-07,214.0,Auto to Gobi's place,Transportation,0
+2022-02-08,2099.0,Bean bag,Other,0
+2022-02-10,641.0,Kfc dinner,Food,0
+2022-02-11,373.0,Dinner with aravind,Food,0
+2022-02-12,491.0,Dinner with aravind and buddies,Food,0
+2022-02-12,70.0,Mirror,Other,0
+2022-02-12,80.0,Lunch,Food,0
+2022-02-13,100.0,Games,Other,0
+2022-02-16,165.0,Side dishes,Food,0
+2022-02-16,475.0,Kfc,Food,0
+2022-02-17,80.0,Lunch,Food,0
+2022-02-18,348.0,Kfc dinner,Food,0
+2022-02-19,111.0,Random stuff for drinks,Food,0
+2022-02-19,250.0,Snacks,Food,0
+2022-02-19,1575.0,Bus ticket,Transportation,0
+2022-02-19,200.0,Took from sbi,Transportation,0
+2022-02-19,380.0,Ramen with gobi,Food,0
+2022-02-19,60.0,Metro,Transportation,0
+2022-02-19,50.0,To auto anna,Other,0
+2022-02-19,270.0,To egmore,Transportation,0
+2022-02-20,200.0,Lunch,Food,0
+2022-02-21,1300.0,It better be worth it,Transportation,0
+2022-02-21,138.0,Travel to koyambedu,Transportation,0
+2022-02-21,336.0,Stuffs,Other,0
+2022-02-21,201.8,Train cbe to chn,Transportation,0
+2022-02-22,120.0,Auto to laxmi mills,Transportation,0
+2022-02-23,399.0,Hoodie for gobi,Other,0
+2022-02-23,83.0,Eggs,Food,0
+2022-02-23,399.0,Earphone,Other,0
+2022-02-24,289.0,Creamstone,Food,0
+2022-02-24,324.7,Tamen,Food,0
+2022-02-26,100.0,To karthi,Other,0
+2022-02-26,40.0,Snacks,Food,0
+2022-02-26,84.0,Tea lights,Food,0
+2022-02-27,243.0,Lunch,Food,0
+2022-02-28,339.15,Pizza,Food,0
+2022-03-01,78.0,Dinner,Food,0
+2022-03-01,30.0,Metro,Transportation,0
+2022-03-01,67.0,Snacks,Food,0
+2022-03-02,50.0,Brownie,Food,0
+2022-03-02,300.0,To lended people,Other,0

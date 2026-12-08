@@ -1,0 +1,11 @@
+{
+  "mae": {
+    "Baseline: same as last month": 2148.7075,
+    "Baseline: 3-month average": 1728.304791666667,
+    "LinearRegression": 2029.4780840914334,
+    "Ridge": 1768.8323620167116,
+    "RandomForest": 1918.7139259554813
+  },
+  "best_ml_model": "Ridge",
+  "beats_baselines": false
+}

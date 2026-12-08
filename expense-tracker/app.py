@@ -33,6 +33,10 @@ def load_models():
 
 
 categorizer, forecast_bundle, anomaly_bundle = load_models()
+# make sure every category the model can predict is also a valid category in the app
+for _c in categorizer.classes_:
+    if _c not in db.CATEGORIES:
+        db.CATEGORIES.append(_c)
 
 
 def predict_category(description: str):
